@@ -26,8 +26,8 @@ IDS-ML-Project/
 
 1. Clone the repository:
    ```bash
-   git clone <your-repository-url>
-   cd IDS-ML-Project
+   git clone https://github.com/DhruvNorthStar/intrusion-detection-system-ml.git
+   cd intrusion-detection-system-ml
    ```
 2. Create and activate a virtual environment (recommended):
    ```bash
